@@ -2,7 +2,7 @@
 
 An end-to-end analysis of 6,409 Naukri job postings for five data roles (Data Engineer, Data Scientist, Data Analyst, ML Engineer, BI Analyst/Developer): cleaning, skill extraction, SQL, statistics, association rules, a role classifier and a Power BI dashboard.
 
-**Live site:** https://RachitKathuria-14.github.io/YOUR-REPO/
+**Live site:** https://RachitKathuria-14.github.io/talentpulse/
 **Report:** [reports/research_report.pdf](reports/research_report.pdf) · **Dashboard export:** [dashboard/TalentPulse_dashboard.pdf](dashboard/TalentPulse_dashboard.pdf)
 
 ## Main findings
