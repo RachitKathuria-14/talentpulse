@@ -1,0 +1,37 @@
+skill_name,share_of_tech_jobs_pct,my_pct,jobspiq_rank,my_rank
+Python,30.5,46.6,1.0,1.0
+SQL,23.4,44.0,2.0,2.0
+AWS,21.0,22.4,3.0,5.0
+CI/CD,20.1,6.4,4.0,17.0
+Azure,18.8,21.5,5.0,6.0
+Java,14.0,7.9,6.0,14.0
+Kubernetes,10.8,3.6,7.0,28.0
+Docker,10.8,3.5,7.0,29.0
+JavaScript,10.7,2.4,9.0,33.0
+Machine Learning,10.6,33.7,10.0,3.0
+Google Cloud,10.5,13.3,11.0,7.0
+LLMs,9.9,3.7,12.0,27.0
+Linux,9.3,5.3,13.0,21.0
+Generative AI,8.5,3.4,14.0,30.0
+Oracle,6.2,5.0,15.0,23.0
+PostgreSQL,5.9,4.2,16.0,25.0
+RAG,5.6,0.7,17.0,35.0
+Power BI,4.6,12.2,18.0,8.0
+Kafka,4.5,5.1,19.0,22.0
+C++,4.3,2.5,20.0,32.0
+Apache Spark,4.2,23.2,21.0,4.0
+Databricks,4.1,11.0,22.0,9.0
+SQL Server,4.0,4.1,23.0,26.0
+MySQL,3.8,4.6,24.0,24.0
+Snowflake,3.7,7.6,25.0,16.0
+MongoDB,3.0,2.2,26.0,34.0
+LangChain,2.7,0.7,27.0,35.0
+PyTorch,2.1,5.4,28.0,20.0
+NLP,2.1,9.7,28.0,10.0
+Tableau,2.1,8.5,28.0,13.0
+Airflow,2.0,6.3,31.0,18.0
+TensorFlow,1.9,6.2,32.0,19.0
+Deep Learning,1.8,7.7,33.0,15.0
+Computer Vision,0.9,3.2,34.0,31.0
+Scala,0.9,8.8,34.0,11.0
+Hadoop,0.8,8.6,36.0,12.0
